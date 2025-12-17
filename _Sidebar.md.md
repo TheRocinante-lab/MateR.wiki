@@ -1,0 +1,8 @@
+* [[Home]]
+* [[Installation and update]]
+* [[Quick Start]]
+* [[Computing Usefulness Criterion]]
+* [[Genomic Mating Optimization]]
+* [[Examples: Diploid Schemes]]
+* [[Examples: Autopolyploid Schemes]]
+* [[FAQ]]
