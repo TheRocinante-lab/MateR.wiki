@@ -1,12 +1,21 @@
+# FAQ
 
-Q: What is PropSD?
-A: A diversity metric estimating loss of additive SD (σ_a), tied to long-term gain (Introduction, page 2).
+## What is PropSD?
+PropSD is a diversity metric that targets proportional loss of additive SD ($\sigma_a$), intended to be interpretable over cycles.
 
-Q: Does MateR handle dominance?
+## How do I choose PropSDcutoff?
+A practical way is to translate it into retained response over k cycles:
+$retained = (1 - PropSD)^k$.
+(We also recommend showing a small table for k = 5/10/20 in the paper appendix.)
 
-A: Yes, consistently under breeding/genotypic parameterizations (page 2).
+## Does Bulmer effect matter?
+Yes. Selection-induced LD can cause realized genetic variance to change faster than LD-free (genic) expectations in some regimes, especially early cycles or under strong selection.
 
-Q: How to tune PropSD_cutoff?
+## Can I use ROH instead of PropSD?
+ROH-based inbreeding can be useful for individual autozygosity in outbred populations, but it does not directly substitute for controlling expected loss of $\sigma_a$ under a mating plan.
 
-A: See paper's Table (Discussion): 0.01 small, 0.05 moderate; simulates retained response over cycles.
-For more, open an issue on GitHub.
+## Where do I ask questions / report bugs?
+Open a GitHub issue with:
+- minimal reproducible example
+- sessionInfo()
+- package version / commit hash (if installed from GitHub)
