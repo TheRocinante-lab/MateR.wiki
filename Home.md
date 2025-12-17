@@ -1,14 +1,31 @@
-# Welcome to the MateR Wiki!
+# Welcome to the MateR Wiki
 
-MateR is an R package for computing the usefulness criterion and applying genomic mating in breeding programs. It supports diploids, autopolyploids, and hybrid schemes, incorporating dominance effects and a novel diversity metric (PropSD).
+**MateR** is an R package for computing the **usefulness criterion (UC)** and performing **genomic mating / mate allocation** while controlling diversity loss via **PropSD** (proportional loss of additive SD, $\sigma_a$).
 
-First, follow the [Installation and update] page to get started.
+MateR supports:
+- **Diploids and autopolyploids**
+- **Hybrid-oriented schemes** (e.g., tester-based designs)
+- **Additive and dominance effects**
+- Multiple within-family variance engines (e.g., LD-aware vs independence approximations), depending on available genotype/phasing information.
 
-This wiki provides tutorials, examples, and references. Key sections include:
-- Basic usage for computing family means and variances.
-- Optimization for mate allocation.
-- Examples from simulations in diploid and autotetraploid crops.
+## Where to start
+1. [[Installation and update]]  
+2. [[Quick Start]] (minimum working workflow)  
+3. [[Computing Usefulness Criterion]] (math + assumptions)  
+4. [[Genomic Mating Optimization]] (constraints, replication, Pareto front)
 
-If you're new, start with the [Quick Start] guide. For advanced topics, see [Examples: Diploid Schemes] or [FAQ].
+## Typical workflow (conceptual)
+1. Prepare **parent genotypes** (and optional LD/phasing inputs).
+2. Specify **marker effects** (additive ± dominance; genotypic vs breeding parametrization).
+3. Compute **family mean** and **within-family SD**, then **UC**.
+4. Optimize a mating plan under:
+   - parent usage limits,
+   - number of families,
+   - replication caps,
+   - **PropSDcutoff** diversity constraint.
+5. Inspect the **Pareto front** (gain vs diversity) and choose a plan consistent with your breeding horizon.
 
-For the full paper, see the Genetics journal submission (2025).
+## Links
+- Code repository: MateR (GitHub)
+- Issues / questions: open a GitHub issue with a minimal reproducible example
+- Paper: Genetics submission (2025)
