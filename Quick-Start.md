@@ -5,7 +5,7 @@ Load the package:
 
 Compute usefulness for a simple cross (example from paper's diploid simulation):
 
-```{r}
+```r
 # Assume marker effects (additive a, dominance d) and genotypes
 genotypes <- matrix(c(0,1,2), nrow=2)  # Simplified for parents P1 and P2
 a_effects <- c(0.5, 0.3)
