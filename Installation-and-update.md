@@ -1,31 +1,63 @@
-# Welcome to the MateR Wiki
+# Installation and update
 
-**MateR** is an R package for computing the **usefulness criterion (UC)** and performing **genomic mating / mate allocation** while controlling diversity loss via **PropSD** (proportional loss of additive SD, $\sigma_a$).
+## Install from GitHub
+We recommend `remotes` (lighter than `devtools`):
 
-MateR supports:
-- **Diploids and autopolyploids**
-- **Hybrid-oriented schemes** (e.g., tester-based designs)
-- **Additive and dominance effects**
-- Multiple within-family variance engines (e.g., LD-aware vs independence approximations), depending on available genotype/phasing information.
+```r
+install.packages("remotes")
+remotes::install_github("TheRocinante-lab/MateR")
+library(MateR)
+```
 
-## Where to start
-1. [[Installation and update]]  
-2. [[Quick Start]] (minimum working workflow)  
-3. [[Computing Usefulness Criterion]] (math + assumptions)  
-4. [[Genomic Mating Optimization]] (constraints, replication, Pareto front)
+Optional / suggested dependencies
 
-## Typical workflow (conceptual)
-1. Prepare **parent genotypes** (and optional LD/phasing inputs).
-2. Specify **marker effects** (additive ± dominance; genotypic vs breeding parametrization).
-3. Compute **family mean** and **within-family SD**, then **UC**.
-4. Optimize a mating plan under:
-   - parent usage limits,
-   - number of families,
-   - replication caps,
-   - **PropSDcutoff** diversity constraint.
-5. Inspect the **Pareto front** (gain vs diversity) and choose a plan consistent with your breeding horizon.
+MateR workflows may rely on companion packages used in the MateR ecosystem (e.g., for training-set design, utilities, etc.).
 
-## Links
-- Code repository: MateR (GitHub)
-- Issues / questions: open a GitHub issue with a minimal reproducible example
-- Paper: Genetics submission (2025)
+```r
+remotes::install_github("TheRocinante-lab/TrainSel")
+```
+
+Update to the latest version
+```r
+remotes::install_github("TheRocinante-lab/MateR", upgrade = "never")
+```
+
+Reproducibility tip
+For papers/benchmarks, record:
+
+```r
+sessionInfo()
+```
+
+
+
+and (if installing from GitHub) the package commit hash you used.
+
+
+---
+
+### Page: **Quick Start**
+```markdown
+# Quick Start
+
+This page shows the minimal logic of MateR: compute **family mean**, **within-family SD**, then **UC**, and (optionally) optimize a mating plan.
+
+> Tip: once you paste your exact MateR function names here, we’ll convert this into a fully copy-paste working example.
+
+## 1) Load data
+You need (at minimum):
+- A parent genotype matrix `M` (individuals × markers)
+- Marker effects (additive `a`, optional dominance `d`)
+- Optional LD / phasing information if using LD-aware within-family variance
+
+```r
+library(MateR)
+
+# M <- ...   # parent genotypes
+# a <- ...   # additive effects (per marker)
+# d <- ...   # dominance effects (optional)
+
+
+
+
+
