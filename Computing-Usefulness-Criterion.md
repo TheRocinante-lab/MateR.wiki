@@ -42,16 +42,4 @@ MateR implements these calculations (including LD-aware propagation where applic
 
 ## Computing UC in MateR
 
-Use `compute_usefulness()` for the full implementation (mean, within-family SD, and usefulness):
 
-```r
-# Example (template) — replace object names with your data
-# out <- compute_usefulness(
-#   M = M_parents,
-#   a = a_effects,
-#   d = d_effects,            # optional
-#   parametrization = "breeding"  # or "genotypic"
-# )
-# out$mean
-# out$sd
-# out$UC
