@@ -6,6 +6,10 @@ The family mean is computed using genotypic frequencies (Equation 3):
 ```
 
 Extended to the genome (Equation 4):
+
+```{r}
 E(g_F) = ∑{j=1}^{n_j} μ{F,j}
+```
+
 Within-family variance includes LD propagation (page 3).
 Use compute_usefulness() function in MateR for full implementation, supporting breeding and genotypic parameterizations.
