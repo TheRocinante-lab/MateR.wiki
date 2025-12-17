@@ -6,7 +6,6 @@ PropSD is a diversity metric that targets proportional loss of additive SD ($\si
 ## How do I choose PropSDcutoff?
 A practical way is to translate it into retained response over k cycles:
 $retained = (1 - PropSD)^k$.
-(We also recommend showing a small table for k = 5/10/20 in the paper appendix.)
 
 ## Does Bulmer effect matter?
 Yes. Selection-induced LD can cause realized genetic variance to change faster than LD-free (genic) expectations in some regimes, especially early cycles or under strong selection.
