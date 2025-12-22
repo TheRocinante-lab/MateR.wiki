@@ -1,6 +1,6 @@
 # Welcome to the MateR Wiki
 
-$\color{#FF0000}{This~Wiki~is~work~in~progress.~Extensive~working~examples~are~available~in~the~vignette!}$
+$\color{#FF0000}{\text{This Wiki is work in progress. Extensive working examples are available in the vignette!}}$
 
 **MateR** is an R package for computing the **usefulness criterion (UC)** and performing **genomic mating / mate allocation** while controlling diversity loss via **PropSD** (proportional loss of additive SD, $\sigma_a$).
 
