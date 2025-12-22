@@ -8,15 +8,12 @@ This page summarizes the core calculations used by MateR to compute the **useful
 
 For a given family \(F\) and locus \(j\), the expected **locus contribution** to the family mean is computed from the **genotypic frequencies** in the progeny (Eq. 3):
 
-$$\mu_{F,j}
-= P_{aa(F,j)}\,(2a_j + 0d_j)
-+ P_{Aa(F,j)}\,(1a_j + 1d_j)
-+ P_{AA(F,j)}\,(0a_j + 0d_j)$$
+$$\mu_{F,j} = P_{aa(F,j)}\,(2a_j + 0d_j) + P_{Aa(F,j)}\,(1a_j + 1d_j) + P_{AA(F,j)}\,(0a_j + 0d_j)$$
 
 where:
-- \(P_{aa(F,j)}, P_{Aa(F,j)}, P_{AA(F,j)}\) are the expected genotype frequencies in family \(F\) at locus \(j\),
-- \(a_j\) is the additive effect at locus \(j\),
-- \(d_j\) is the dominance deviation at locus \(j\).
+- $P_{aa(F,j)}, P_{Aa(F,j)}, P_{AA(F,j)}$ are the expected genotype frequencies in family $F$ at locus $j$,
+- $a_j$ is the additive effect at locus $j$,
+- $d_j$ is the dominance deviation at locus $j$.
 
 > **Interpretation:** the expected contribution is a probability-weighted average of the genotype values at that locus.
 
